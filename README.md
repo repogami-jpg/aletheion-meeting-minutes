@@ -4,8 +4,8 @@
 
 [English README](README.en.md)
 
-## デモ（スクリーンショット / GIF 差し替え枠）
-`![Demo](docs/demo.gif)`
+## デモ
+![Demo](docs/demo.gif)
 
 ## 特徴
 - 社外秘の会議・通話を外部送信せず PC 内で処理

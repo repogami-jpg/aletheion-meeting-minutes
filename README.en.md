@@ -5,7 +5,7 @@
 [日本語 README](README.md)
 
 ## Demo
-`![Demo](docs/demo.gif)`
+![Demo](docs/demo.gif)
 
 ## Features
 - 100% local processing (no confidential audio/text sent to the cloud)
